@@ -1133,3 +1133,4 @@ body .br-page{background:linear-gradient(180deg,var(--brand),#fdf8f1 62%,var(--b
 @media(max-width:1200px){.br-slider .br-tile{flex-basis:calc((100% - 36px)/3)}}
 @media(max-width:760px){.br-slider .br-tiles{gap:12px}.br-slider .br-tile{flex-basis:72%}.br-nav{width:40px;height:40px;font-size:24px}}
 .br-hero nav{gap:6px}.br-hero nav a{padding:7px 13px}
+.rg .rg-core{padding-bottom:112px}@media(max-width:760px){.rg .rg-core{padding-bottom:118px}}

@@ -14,7 +14,7 @@
 @endphp
 <div class="rg">
   <div class="rg-core" aria-hidden="true">
-    <img src="{{ asset('img/brand/mirani.jpg') }}" alt="" loading="lazy">
+    <img src="{{ asset('img/fafgen/ruang-tengah.jpg') }}?v={{ filemtime(public_path('img/fafgen/ruang-tengah.jpg')) }}" alt="" loading="lazy">
     <div><img src="{{ asset('img/fafgen/mark.svg') }}" alt=""><b>FAFGEN</b><span>Business &amp; Personal Growth</span></div>
   </div>
   @foreach($ruang as $sisi => $daftar)

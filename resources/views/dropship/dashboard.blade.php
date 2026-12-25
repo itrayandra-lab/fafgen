@@ -215,13 +215,13 @@
 
 {{-- SESSION FLASH --}}
 @if(session('success'))
-<script>showToast("{{ addslashes(session('success')) }}", 'success')</script>
+<script>addEventListener('DOMContentLoaded', () => showToast("{{ addslashes(session('success')) }}", 'success'))</script>
 @endif
 @if(session('error'))
-<script>showToast("{{ addslashes(session('error')) }}", 'error')</script>
+<script>addEventListener('DOMContentLoaded', () => showToast("{{ addslashes(session('error')) }}", 'error'))</script>
 @endif
 @if(session('info'))
-<script>showToast("{{ addslashes(session('info')) }}", '')</script>
+<script>addEventListener('DOMContentLoaded', () => showToast("{{ addslashes(session('info')) }}", ''))</script>
 @endif
 
 @endsection

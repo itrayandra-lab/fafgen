@@ -159,9 +159,9 @@
   </details>
 </div>
 
-@if(session('success'))<script>showToast({!! json_encode(session('success')) !!}, 'success')</script>@endif
-@if(session('error'))<script>showToast({!! json_encode(session('error')) !!}, 'error')</script>@endif
-@if(session('info'))<script>showToast({!! json_encode(session('info')) !!}, '')</script>@endif
+@if(session('success'))<script>addEventListener('DOMContentLoaded', () => showToast({!! json_encode(session('success')) !!}, 'success'))</script>@endif
+@if(session('error'))<script>addEventListener('DOMContentLoaded', () => showToast({!! json_encode(session('error')) !!}, 'error'))</script>@endif
+@if(session('info'))<script>addEventListener('DOMContentLoaded', () => showToast({!! json_encode(session('info')) !!}, ''))</script>@endif
 @endsection
 
 @push('scripts')
