@@ -1045,3 +1045,91 @@ body:has(>.box){background:linear-gradient(90deg,rgba(251,246,238,.9),rgba(251,2
 .dk-split p,.dk-split li{font-size:15px;line-height:1.75;color:#5a4234}
 @media(max-width:1100px){.dk-5{grid-template-columns:repeat(2,minmax(0,1fr))}.dk-3{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:700px){.dk-3,.dk-5,.dk-split{grid-template-columns:minmax(0,1fr)}.dk-split.flip img{order:0}}
+
+/* enam Ruang: bagan melingkar seperti presentasi */
+body .rg-sec{background:radial-gradient(48% 55% at 50% 62%,rgba(222,178,108,.34),transparent 70%),linear-gradient(180deg,#fbf3e8,#f3e2cc) !important}
+body .rg-sec:before,body .rg-sec:after{display:none !important}
+.rg-sec .rg-lead{max-width:560px;margin:10px auto 0;color:#6d594b;font-size:15.5px;line-height:1.7}
+.rg{display:grid;grid-template-columns:minmax(0,1fr) minmax(280px,400px) minmax(0,1fr);grid-template-areas:'kiri core kanan';gap:30px;align-items:center;max-width:1440px;margin:36px auto 10px;text-align:left}
+.rg-col{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:20px}.rg-kiri{grid-area:kiri}.rg-kanan{grid-area:kanan}
+.rg-col li{display:flex;align-items:center;gap:20px;padding:14px 24px 14px 14px;border-radius:999px;background:linear-gradient(135deg,rgba(255,255,255,.94),rgba(255,248,238,.72));border:1px solid #fff;box-shadow:0 16px 36px rgba(100,65,32,.13);transition:transform .25s,box-shadow .25s}
+.rg-col li:hover{transform:translateY(-4px);box-shadow:0 22px 44px rgba(100,65,32,.2)}
+.rg-kiri li{flex-direction:row-reverse;text-align:right;padding:14px 14px 14px 24px}
+.rg-kiri li:nth-child(2){margin-right:28px;margin-left:-28px}.rg-kanan li:nth-child(2){margin-left:28px;margin-right:-28px}
+.rg-col li>img{flex:none;width:112px;height:112px;border-radius:50%;object-fit:cover;padding:4px;background:linear-gradient(135deg,#f1d59c,#9a672d)}
+.rg-col li>div{flex:1;min-width:0}
+.rg-col h3{margin:0 0 4px;font:700 25px/1.15 'Cormorant Garamond',serif;color:#2b1810}
+.rg-col p{margin:0;font-size:13.5px;line-height:1.55;color:#6d594b}
+.rg-core{grid-area:core;position:relative;justify-self:center;width:100%;max-width:400px;padding-bottom:74px}
+.rg-core>img{display:block;width:100%;aspect-ratio:1;object-fit:cover;border-radius:50%;padding:7px;background:linear-gradient(135deg,#f6dfae,#9a672d 55%,#f1d59c);box-shadow:0 0 0 16px rgba(255,255,255,.55),0 0 0 17px rgba(201,151,76,.4),0 30px 60px rgba(100,65,32,.25)}
+.rg-core>div{position:absolute;left:50%;bottom:0;transform:translateX(-50%);width:210px;height:150px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:5px;border-radius:40px;background:linear-gradient(160deg,#3d2517,#22130b);border:2px solid #d8ae6c;box-shadow:0 20px 40px rgba(60,35,15,.35)}
+.rg-core>div img{width:42px;height:42px}
+.rg-core>div b{font:500 19px 'Jost',sans-serif;letter-spacing:.3em;margin-right:-.3em;color:#f6e2bb}
+.rg-core>div span{font-size:10.5px;color:#e9d3ae}
+.rg-motto{margin:26px 0 0;font:italic 600 22px 'Cormorant Garamond',serif;color:#9a672d;text-align:center}
+.dk-split+h2+.rg .rg-core{display:block}
+@media(max-width:1199px){.rg{grid-template-columns:1fr 1fr;grid-template-areas:'core core' 'kiri kanan'}.rg-kiri li{flex-direction:row;text-align:left;padding:14px 24px 14px 14px}.rg-col li:nth-child(2){margin:0 !important}}
+@media(max-width:760px){.rg{grid-template-columns:minmax(0,1fr);grid-template-areas:'core' 'kiri' 'kanan';gap:16px}.rg-col{gap:14px}.rg-col li,.rg-kiri li{border-radius:26px;gap:14px;padding:12px}.rg-col li>img{width:78px;height:78px}.rg-col h3{font-size:21px}.rg-core{max-width:280px}}
+@media(max-width:600px){header .logo a:after,header.sticky .logo a:after{display:none !important;content:none !important}}
+
+/* brand dulu, baru produk */
+.br-tiles{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:18px;max-width:1500px;margin:32px auto 8px;text-align:left}
+.br-tile{display:flex;flex-direction:column;overflow:hidden;border-radius:26px;background:linear-gradient(180deg,#fff,var(--brand));border:1px solid #fff;box-shadow:0 16px 36px rgba(100,65,32,.12);text-decoration:none !important;transition:transform .25s,box-shadow .25s}
+.br-tile:hover{transform:translateY(-6px);box-shadow:0 26px 52px rgba(100,65,32,.22)}
+.br-tile img{width:100%;aspect-ratio:1;object-fit:cover}
+.br-tile div{padding:18px 20px 22px}
+.br-tile h3{margin:0;font:700 30px/1.1 'Cormorant Garamond',serif;color:#2b1810}
+.br-tile p{margin:4px 0 14px;font-size:13px;color:#6d594b}
+.br-tile em{font-style:normal;font-weight:800;font-size:11.5px;letter-spacing:.1em;text-transform:uppercase;color:#8a5a2e}
+.br-hero{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:30px;align-items:center;padding:48px clamp(16px,6vw,140px);background:linear-gradient(120deg,#fdf7ee,var(--brand))}
+.br-hero>img{width:100%;max-width:520px;justify-self:center;border-radius:32px;box-shadow:0 28px 56px rgba(80,48,22,.25)}
+.br-hero nav{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:28px}
+.br-hero nav a{padding:8px 18px;border-radius:999px;background:rgba(255,255,255,.75);border:1px solid #fff;font-weight:800;font-size:12.5px;color:#4a3020;text-decoration:none}
+.br-hero nav a.on{background:linear-gradient(135deg,#4a2d1c,#8a5c38);color:#fff}
+.br-hero span{font-weight:800;font-size:11.5px;letter-spacing:.2em;text-transform:uppercase;color:#9a672d}
+.br-hero h1{margin:6px 0 12px;font:700 clamp(42px,6vw,78px)/1.05 'Cormorant Garamond',serif;color:#2b1810}
+.br-hero p{max-width:520px;font-size:15.5px;line-height:1.75;color:#5a4234}
+.br-hero .br-soon{display:inline-block;padding:10px 18px;border-radius:16px;background:rgba(255,255,255,.85);font-weight:700;font-size:13px}
+.br-page .wrap{padding-top:36px;padding-bottom:70px}
+.br-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:20px;margin:20px 0 44px}
+.pk-soon{display:inline-block;margin:0 0 6px;padding:3px 12px;border-radius:999px;background:#2b1810;color:#f6e2bb;font-weight:800;font-size:10.5px;letter-spacing:.08em;text-transform:uppercase}
+@media(max-width:1200px){.br-tiles{grid-template-columns:repeat(3,minmax(0,1fr))}.br-grid{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media(max-width:760px){.br-tiles,.br-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}.br-hero{grid-template-columns:minmax(0,1fr);padding:28px 16px}.br-tile h3{font-size:23px}.br-tile div{padding:12px 14px 16px}}
+
+/* dropdown Koleksi selebar layar dan tidak terpotong */
+@media(min-width:992px){
+  .fm-in{box-sizing:border-box;width:100%;max-width:1640px;padding:30px clamp(20px,3vw,48px) 34px;gap:clamp(18px,2.4vw,46px)}
+  .fm-col{min-width:0}
+  .fm-tiles{min-width:0;grid-template-columns:repeat(4,minmax(0,1fr))}
+}
+@media(min-width:992px) and (max-width:1500px){.fm-tiles{grid-template-columns:repeat(2,minmax(0,1fr))}header .navbar-nav .fm-tiles a{aspect-ratio:16/10}}
+@media(min-width:992px){header nav.navbar.ownmenu,header.sticky nav.navbar.ownmenu{position:static !important}}
+
+/* latar ruang pamer dan warna tiap brand */
+body .rg-sec,body .br-sec{background:linear-gradient(180deg,rgba(255,250,242,.88),rgba(255,248,238,.35) 45%,rgba(250,236,216,.55)),url(/img/fafgen/bg-ruang.jpg) center/cover no-repeat !important}
+body .br-sec:before,body .br-sec:after{display:none !important}
+.br-tile{background:linear-gradient(180deg,var(--brand),#fff 130%)}
+.br-tile img{display:block}
+body .br-page{background:linear-gradient(180deg,var(--brand),#fdf8f1 62%,var(--brand)) !important}
+.br-page .br-hero{grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);background:linear-gradient(105deg,var(--brand),#fffaf4 55%,var(--brand));min-height:560px}
+.br-page .br-hero>img{max-width:860px;aspect-ratio:16/9;object-fit:cover;border:8px solid rgba(255,255,255,.75)}
+.br-page .br-grid{grid-template-columns:repeat(4,minmax(0,1fr));max-width:1440px;margin-left:auto;margin-right:auto}
+.br-page .br-grid .pk{background:#fff;box-shadow:0 18px 40px rgba(80,48,22,.13)}
+@media(max-width:1200px){.br-page .br-grid{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media(max-width:760px){.br-page .br-hero{grid-template-columns:minmax(0,1fr);min-height:0}.br-page .br-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(min-width:992px){html body header nav.navbar.ownmenu.navbar-expand-lg{position:static !important}}
+@media(min-width:992px){html body header nav#desktopNav.navbar,html body header.sticky nav#desktopNav.navbar{position:static !important}}
+
+/* brand digeser */
+.br-slider{position:relative;max-width:1500px;margin:26px auto 8px;padding:0 4px}
+.br-slider .br-tiles{display:flex;gap:18px;margin:0;padding:8px 2px 22px;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none}
+.br-slider .br-tiles::-webkit-scrollbar{display:none}
+.br-slider .br-tile{flex:0 0 calc((100% - 72px)/5);scroll-snap-align:start}
+.br-nav{position:absolute;top:42%;z-index:3;width:52px;height:52px;border-radius:50%;border:1px solid #fff;background:rgba(255,252,247,.96);box-shadow:0 12px 28px rgba(100,65,32,.22);font:600 30px/1 'Cormorant Garamond',serif;color:#4a2d1c;cursor:pointer}
+.br-nav.prev{left:-22px}.br-nav.next{right:-22px}
+.br-nav:hover{background:#4a2d1c;color:#f6e2bb}
+.br-page .br-hero>img{aspect-ratio:auto;width:auto;max-width:100%;max-height:620px}
+@media(max-width:1560px){.br-nav.prev{left:0}.br-nav.next{right:0}}
+@media(max-width:1200px){.br-slider .br-tile{flex-basis:calc((100% - 36px)/3)}}
+@media(max-width:760px){.br-slider .br-tiles{gap:12px}.br-slider .br-tile{flex-basis:72%}.br-nav{width:40px;height:40px;font-size:24px}}
+.br-hero nav{gap:6px}.br-hero nav a{padding:7px 13px}

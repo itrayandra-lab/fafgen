@@ -53,7 +53,7 @@
         @isset($d['when'])<div><dt>Dipakai</dt><dd>{{ implode(' · ', $d['when']) }}</dd></div>@endisset
         @isset($d['skin'])<div><dt>Untuk kulit</dt><dd>{{ implode(', ', $d['skin']) }}</dd></div>@endisset
         @if($bpom)<div><dt>Notifikasi BPOM</dt><dd>{{ $bpom[1] }}</dd></div>@endif
-        <div><dt>Stok</dt><dd>{{ $product->stock > 0 ? 'Tersedia' : 'Habis' }}</dd></div>
+        <div><dt>Stok</dt><dd>{{ $product->stock > 0 ? 'Tersedia' : (config('brands.'.$product->brand.'.ready', true) ? 'Habis' : 'Segera hadir') }}</dd></div>
       </dl>
 
       @if(! empty($d['benefits']))<ul class="pd2-checks">@foreach($d['benefits'] as $b)<li>{{ $b }}</li>@endforeach</ul>@endif
@@ -66,7 +66,7 @@
         <button type="submit" class="btn-fa">Tambah ke Keranjang</button>
       </form>
       @else
-      <p class="pd2-out">Stok sedang habis.</p>
+      <p class="pd2-out">{{ config('brands.'.$product->brand.'.ready', true) ? 'Stok sedang habis.' : 'Segera hadir. Harga masih rencana dan produk belum bisa dibeli.' }}</p>
       @endif
       <div class="pd2-share">
         <a href="{{ $wa }}" target="_blank" rel="noopener">Bagikan ke WhatsApp</a>

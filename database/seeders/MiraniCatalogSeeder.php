@@ -17,7 +17,7 @@ class MiraniCatalogSeeder extends Seeder
 
             foreach ($products as [$sku, $name, $price, $bpom, $photo, $active, $featured, $summary]) {
                 Product::firstOrCreate(['slug' => Str::slug($name)], [
-                    'name' => $name, 'category_id' => $category->id, 'price' => $price, 'stock' => 100, 'weight' => 250,
+                    'name' => $name, 'brand' => 'mirani', 'category_id' => $category->id, 'price' => $price, 'stock' => 100, 'weight' => 250,
                     'description' => $summary.($bpom ? "\n\nNotifikasi BPOM: {$bpom}" : '')
                         ."\n\nBaca label pada kemasan sebelum dipakai. Hentikan pemakaian bila timbul iritasi.",
                     'image' => $this->photo($photo),

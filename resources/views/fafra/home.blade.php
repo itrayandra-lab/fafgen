@@ -86,9 +86,10 @@
   </ol>
 </div></section>
 
-<section class="frame pearl"><div class="wrap center">
+<section class="frame rg-sec"><div class="wrap center">
   <p class="sec-tag">Business &amp; Personal Growth</p>
   <h2 class="pg-h">Lebih dari sekadar <i>jualan.</i></h2>
+  <p class="rg-lead">Setiap kebutuhan hidup membuka pintu menuju pertumbuhan. Mulai dari ruang yang paling dekat denganmu.</p>
   @include('fafra.deck.ruang')
   <p style="margin-top:24px"><a class="btn-fa" href="{{ route('info', 'tentang') }}">Kenali FAFGEN</a></p>
 </div></section>
@@ -104,14 +105,10 @@
   </div>
 </div></section>
 
-<section class="frame blush"><div class="wrap center">
-  <span class="kicker">Pilihan Produk</span>
-  <h2 class="h-l">Mulai dari yang <span class="foil">kamu butuhkan.</span></h2>
-  <div class="grid">
-    @foreach($featuredProducts as $p)
-    <a class="card glass" href="{{ route('product.show', $p->slug) }}"><div class="pic"><img src="{{ $p->image_url }}" alt="{{ $p->name }}" loading="lazy"></div><span>{{ $p->category?->name }}</span><h3>{{ $p->name }}</h3><b>{{ formatRupiah($p->effective_price) }}</b></a>
-    @endforeach
-  </div>
+<section class="frame pearl br-sec" id="brand"><div class="wrap center">
+  <p class="sec-tag">Brand pilihan</p>
+  <h2 class="h-l">Pilih brand, <span class="foil">temukan produkmu.</span></h2>
+  @include('fafra.deck.brand')
   <div class="pills"><a class="pill-b" href="{{ route('shop.catalog') }}">Semua Produk</a></div>
 </div></section>
 

@@ -81,6 +81,10 @@
 
                     <div class="mb-4">
                         <label class="block text-sm font-medium mb-1">Kategori</label>
+                        <select name="brand" class="form-select mb-3" aria-label="Brand">
+                            <option value="">Tanpa brand</option>
+                            @foreach(config('brands') as $key => $b)<option value="{{ $key }}" @selected(old('brand') === $key)>Brand: {{ $b['name'] }}</option>@endforeach
+                        </select>
                         <select name="category_id" class="form-select">
                             <option value="">— Pilih Kategori —</option>
                             @foreach($categories as $cat)

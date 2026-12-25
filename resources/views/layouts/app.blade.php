@@ -221,7 +221,7 @@ body.page-home header.sticky.scrolled .nav-right .navbar-right li a { border-col
 <script src="{{ asset('js/jquery-1.12.4.min.js') }}"></script>
 <script src="{{ asset('js/popper.min.js') }}"></script>
 <script src="{{ asset('js/bootstrap.bundle.min.js') }}"></script>
-<script src="{{ asset('js/own-menu.js') }}"></script>
+<script src="{{ asset('js/own-menu.js') }}?v={{ filemtime(public_path('js/own-menu.js')) }}"></script>
 <script src="{{ asset('js/jquery.lighter.js') }}"></script>
 <script src="{{ asset('js/jquery.magnific-popup.min.js') }}"></script>
 <script src="{{ asset('js/owl.carousel.min.js') }}"></script>

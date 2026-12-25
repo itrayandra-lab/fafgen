@@ -329,7 +329,7 @@ Dari test API Komerce, berikut rate benchmark (origin: Bandung, weight: 400g):
 ### Environment Variables (`.env`)
 
 ```env
-RAJAONGKIR_API_KEY=isi_kunci_anda
+RAJAONGKIR_API_KEY=W0BFtoiPYpofqqLakODpfHqKIMb6TwXo2cQ40F8K9NQ=
 RAJAONGKIR_TYPE=starter
 RAJAONGKIR_ORIGIN_CITY=23
 ```

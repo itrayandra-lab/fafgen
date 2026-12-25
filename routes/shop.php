@@ -68,3 +68,5 @@ Route::middleware('auth')->group(function () {
 
 // ─── MIDTRANS CALLBACK ───────────────────────────────────────────────────────
 Route::post('/payment/callback', [PaymentController::class, 'callback'])->name('payment.callback');
+
+Route::get('/brand/{slug}', [\App\Http\Controllers\Shop\BrandPageController::class, 'show'])->name('brand.show');

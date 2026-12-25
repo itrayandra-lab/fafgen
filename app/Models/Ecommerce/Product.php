@@ -15,7 +15,7 @@ class Product extends Model
     use SoftDeletes;
 
     protected $fillable = [
-        'name', 'slug', 'description', 'category_id', 'price',
+        'name', 'slug', 'description', 'category_id', 'brand', 'price',
         'discount_price', 'stock', 'weight', 'image', 'lynk_id_link',
         'status', 'is_featured', 'needs', 'cost_price',
     ];

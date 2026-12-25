@@ -30,6 +30,7 @@ class DatabaseSeeder extends Seeder
             NeedSeeder::class,
             FafraRankSeeder::class,
             MiraniCatalogSeeder::class,
+            BrandCatalogSeeder::class,
             FafraContentSeeder::class,
         ]);
     }
