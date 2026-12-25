@@ -1,0 +1,56 @@
+/* Halaman mitra FAFGEN. Semua dibatasi .ff agar tidak bentrok dengan Bootstrap toko. */
+.ff{max-width:1100px;margin:0 auto;padding:24px 16px 56px;color:#17140f;font-family:Nunito,system-ui,sans-serif;font-size:14px}
+.ff h1{font:500 30px/1.2 'Cormorant Garamond',Georgia,serif;margin:0 0 6px;text-transform:none}
+.ff h2{font:500 20px/1.3 'Cormorant Garamond',Georgia,serif;margin:22px 0 8px;text-transform:none}
+.ff .muted{color:#6f675b}
+.ff .ff-nav{display:flex;gap:8px;overflow-x:auto;padding-bottom:12px;margin-bottom:18px;border-bottom:1px solid #e6dcc6}
+.ff .ff-nav a{white-space:nowrap;padding:8px 16px;border-radius:999px;border:1px solid #e6dcc6;color:#17140f;background:#fff}
+.ff .ff-nav a.on{background:#0b0908;border-color:#0b0908;color:#f0dca8}
+.ff .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:12px;margin:12px 0}
+.ff .card{display:block;background:#fff;border:1px solid #e6dcc6;border-radius:16px;padding:18px;margin-bottom:12px}
+.ff .card h2{margin-top:0}
+.ff .stat span{display:block;font-size:12px;color:#6f675b}
+.ff .stat b{font:500 26px 'Cormorant Garamond',Georgia,serif}
+.ff progress{width:100%;height:10px;accent-color:#a57c36}
+.ff input:not([type=checkbox]),.ff textarea,.ff select{width:100%;border:1px solid #d9ceb4;border-radius:10px;padding:9px 12px;background:#fff;font:inherit;color:inherit}
+.ff label{display:block;font-size:13px;font-weight:600;margin:8px 0;text-transform:none}
+.ff .row{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:10px;margin:0}
+.ff .btn{display:inline-block;border:0;border-radius:999px;padding:9px 20px;font-weight:600;background:linear-gradient(135deg,#f0dca8,#c9a45c 55%,#a57c36);color:#1a1307;text-transform:none}
+.ff .btn.outline{background:transparent;border:1px solid #c9a45c;color:#765717}
+.ff .btn.sm{padding:5px 14px;font-size:12px}
+.ff .btn:disabled{opacity:.45}
+.ff .chips{display:flex;flex-wrap:wrap;gap:8px;margin:10px 0}
+.ff .chip{border:1px solid #e6dcc6;border-radius:999px;padding:6px 14px;background:#fff;color:#17140f}
+.ff .chip.active,.ff .chip.on{background:#0b0908;color:#f0dca8}
+.ff .table-scroll{overflow-x:auto}
+.ff table{width:100%;background:#fff;border:1px solid #e6dcc6;border-radius:12px}
+.ff th,.ff td{padding:10px 12px;border-bottom:1px solid #f0e9da;text-align:left;vertical-align:top}
+.ff .num{text-align:right}
+.ff tr.now{background:#f8f1de}
+.ff .note{background:#f5efe0;border-left:3px solid #c9a45c;padding:12px 14px;border-radius:8px}
+.ff .alert{padding:12px 14px;border-radius:10px}
+.ff .alert.ok{background:#eef6ea}.ff .alert.error{background:#fbeceb}
+.ff .sec-tag{font-size:11px;letter-spacing:.18em;text-transform:uppercase;color:#765717}
+
+.ff .wb-cover{border:1px solid #c9a45c;background:linear-gradient(160deg,#fff,#f8f1de)}
+.ff .wb-cover dl{display:grid;grid-template-columns:200px minmax(0,1fr);gap:6px 16px;margin-top:8px}
+.ff .wb-cover dt{color:#6f675b;font-size:13px}
+.ff .wb-cover dd{font-weight:600;border-bottom:1px dotted #e6dcc6}
+@media(max-width:600px){.ff .wb-cover dl{grid-template-columns:1fr}.wb-cover dt{margin-top:6px}}
+.ff .wb-days{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:8px;margin-top:12px}
+@media(max-width:600px){.ff .wb-days{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.ff .wb-day{background:#fff;border:1px solid #e6dcc6;border-radius:12px;padding:10px;font-size:11.5px;color:#6f675b}
+.ff .wb-day b{display:block;color:#17140f;font:600 14px 'Cormorant Garamond',Georgia,serif}
+.ff .wb-day small,.wb-day span{display:block}
+.ff .wb-day.today{border-color:#a57c36;box-shadow:0 0 0 2px #ecdfbd}
+.ff .wb-day.done{background:#0b0908;border-color:#0b0908;color:#bdb4a2}
+.ff .wb-day.done b{color:#f0dca8}
+@media print{header,footer,.ff-nav,.raybot,form button,.btn{display:none!important}textarea{border:1px solid #999}}
+
+/* kaca */
+.ff .card,.ff table,.ff .wb-day{background:rgba(255,255,255,.6);border-color:rgba(255,255,255,.8);box-shadow:0 10px 30px rgba(40,28,8,.08),0 0 0 1px rgba(23,20,15,.07);-webkit-backdrop-filter:blur(20px);backdrop-filter:blur(20px)}
+.ff .ff-nav{background:rgba(255,255,255,.55);border:1px solid rgba(255,255,255,.8);border-radius:999px;padding:8px;box-shadow:0 10px 30px rgba(40,28,8,.08);-webkit-backdrop-filter:blur(20px);backdrop-filter:blur(20px);scrollbar-width:none}
+.ff .ff-nav a{border-color:transparent;background:transparent}
+.ff .ff-nav a.on{background:#0b0908;color:#f0dca8}
+.ff .stat{background:radial-gradient(90% 120% at 100% 0,rgba(201,164,92,.22),transparent 65%),rgba(255,255,255,.6)}
+.ff .wb-day.done{background:#0b0908}

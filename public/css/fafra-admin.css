@@ -1,0 +1,103 @@
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600;700&family=Nunito:wght@400;600;700;800&display=swap');
+/* Panel admin: identitas FAFGEN di atas template bawaan */
+:root{--sidebar-bg:#0b0908}
+.sidebar,.sidebar>div,.sidebar .bg-white{background:#0b0908 !important}
+.sidebar a,.sidebar a span,.sidebar h2,.sidebar h2 span,.sidebar button span{color:#d8d0bd !important}
+.sidebar h2{background:rgba(201,164,92,.08) !important}
+.sidebar .main-logo span,.sidebar .text-\[\#4361ee\]{color:#f0dca8 !important;letter-spacing:.3em}
+.sidebar a.active,.sidebar a.active span{color:#f0dca8 !important}
+.sidebar a.active{background:rgba(201,164,92,.16) !important}
+header .text-\[\#4361ee\]{color:#765717 !important}
+.btn-primary{background:#0b0908 !important;border-color:#c9a45c !important;color:#f0dca8 !important;box-shadow:none !important}
+.text-primary,a:hover .text-primary{color:#765717 !important}
+body,.main-container{background-color:#faf7f1}
+
+body{background:radial-gradient(60% 45% at 30% 0%,rgba(207,169,94,.18),transparent 70%),radial-gradient(45% 45% at 100% 80%,rgba(240,220,168,.28),transparent 70%),#faf7f1 !important;background-attachment:fixed !important}
+.main-container,.main-content{background:transparent !important}
+.panel{background:rgba(255,255,255,.62) !important;border:1px solid rgba(255,255,255,.85);border-radius:16px !important;box-shadow:0 10px 30px rgba(40,28,8,.08),0 0 0 1px rgba(23,20,15,.06) !important;-webkit-backdrop-filter:blur(20px) saturate(140%);backdrop-filter:blur(20px) saturate(140%)}
+.main-content header .shadow-sm,.main-content header>div{background:rgba(255,253,248,.72) !important;-webkit-backdrop-filter:blur(20px);backdrop-filter:blur(20px)}
+.btn{border-radius:999px}
+.form-input,.form-select,.form-textarea{border-radius:12px;border-color:#ddd2b8}
+h5{font-family:'Cormorant Garamond',Georgia,serif}
+
+/* ── panel admin seragam dengan toko: terang, hangat, Cormorant + Nunito ── */
+body,.sidebar,.main-content,input,select,textarea,button,table{font-family:Nunito,system-ui,sans-serif !important}
+.main-content h1,.main-content h2,.main-content h3,.main-content h5{font-family:'Cormorant Garamond',Georgia,serif !important;font-weight:700 !important;letter-spacing:0;text-transform:none}
+.main-content h5{font-size:22px}
+.sidebar,.sidebar>div,.sidebar .bg-white{background:#fffaf3 !important}
+.sidebar{border-right:1px solid rgba(160,120,70,.18);box-shadow:none !important}
+.sidebar a,.sidebar a span,.sidebar h2,.sidebar h2 span,.sidebar button span{color:#4a372b !important}
+.sidebar h2{background:rgba(180,124,80,.08) !important;border-radius:10px}
+.sidebar .main-logo span,.sidebar .text-\[\#4361ee\]{color:#2b1b14 !important;font-family:'Cormorant Garamond',serif !important;font-weight:700}
+.sidebar a.active,.sidebar a:hover{background:linear-gradient(135deg,#d3a877,#a9764a) !important;border-radius:12px}
+.sidebar a.active,.sidebar a.active span,.sidebar a.active svg,.sidebar a:hover span,.sidebar a:hover svg{color:#fff !important}
+.panel{border-radius:22px !important;box-shadow:0 14px 32px rgba(90,55,25,.09) !important}
+.btn-primary{background:linear-gradient(135deg,#d3a877,#a9764a) !important;border:0 !important;color:#fff !important}
+.btn{font-weight:700}
+table thead th{background:rgba(180,124,80,.10) !important;text-transform:uppercase;font-size:11px !important;letter-spacing:.08em}
+table tbody tr:hover{background:rgba(180,124,80,.06)}
+.form-input:focus,.form-select:focus,.form-textarea:focus{border-color:#a9764a !important;--tw-ring-color:#a9764a}
+.sidebar *{color:#4a372b !important}
+.sidebar a.active,.sidebar a.active *,.sidebar li>a:hover,.sidebar li>a:hover *,.sidebar li>button:hover,.sidebar li>button:hover *{color:#fff !important}
+.sidebar li>button:hover,.sidebar li>button.active,.sidebar .nav-item>button.active{background:linear-gradient(135deg,#d3a877,#a9764a) !important;border-radius:12px}
+.sidebar li>button.active,.sidebar li>button.active *{color:#fff !important}
+
+/* ── kepala halaman ── */
+.ad-hero{position:relative;min-height:190px;display:flex;flex-direction:column;justify-content:center;padding:26px 34px;margin-bottom:20px;border-radius:28px;border:1px solid #fff;box-shadow:0 22px 48px rgba(100,65,32,.13);background:linear-gradient(90deg,rgba(253,246,237,.98) 0,rgba(253,246,237,.9) 42%,rgba(253,246,237,0) 72%),var(--photo) right 35%/58% auto no-repeat,#f7ead9}
+.ad-hero span{font:800 11px Nunito,sans-serif;letter-spacing:.2em;text-transform:uppercase;color:#a5733a}
+.main-content .ad-hero h1{margin:6px 0 4px;font-size:40px !important;line-height:1.1;color:#2b1b14}
+.ad-hero p{margin:0;max-width:440px;font-size:14px;line-height:1.6;color:#5a4234}
+@media(max-width:800px){.ad-hero{padding:130px 18px 18px;min-height:0;background:linear-gradient(180deg,rgba(253,246,237,0) 20%,#fbf1e3 62%),var(--photo) center top/cover no-repeat,#f7ead9}.main-content .ad-hero h1{font-size:30px !important}}
+.dsh-head{display:none !important}
+
+/* logo sidebar */
+.sidebar .main-logo span:first-child{display:inline-block !important;opacity:1 !important;visibility:visible !important;font:700 27px/1 'Cormorant Garamond',serif !important;letter-spacing:.1em !important;color:#2b1b14 !important;-webkit-text-fill-color:#2b1b14 !important}
+.sidebar .main-logo,.sidebar .main-logo:hover{background:none !important}
+
+/* kotak bantuan */
+body .rl-help{background:rgba(255,255,255,.75) !important;border:1px solid #fff !important;border-left:4px solid #c49361 !important;border-radius:18px !important;box-shadow:0 10px 24px rgba(100,65,32,.07);color:#4a372b !important}
+body .rl-help *{color:#4a372b !important}
+body .rl-help .rl-help-q{background:linear-gradient(135deg,#d3a877,#a9764a) !important;color:#fff !important}
+
+/* filter sejajar */
+.main-content form.flex>.form-input.w-auto,.main-content form.flex>.form-select.w-auto{width:auto !important}
+.main-content form.flex>.form-select.w-auto{min-width:190px}
+.main-content .form-input,.main-content .form-select,.main-content .form-textarea{background-color:#fff;border-radius:14px !important;min-height:44px}
+.main-content input[type=file].form-input{padding:8px 12px}
+
+/* tombol kaca */
+body .main-content .btn,body .main-content button.btn{border-radius:999px !important;font-weight:800;letter-spacing:.05em;text-transform:uppercase;font-size:11.5px}
+body .main-content .btn-primary,body .main-content .btn-success{border:1px solid rgba(255,229,196,.75) !important;background:linear-gradient(135deg,#4a2d1c,#8a5c38 55%,#5c3a24) !important;color:#fff !important;box-shadow:inset 0 1px 1px rgba(255,255,255,.4),0 8px 18px rgba(120,76,42,.26) !important}
+body .main-content .btn[disabled]{opacity:.45}
+body .main-content .btn-outline-primary,body .main-content .btn-outline-secondary{background:rgba(255,255,255,.8) !important;border:1px solid rgba(176,128,84,.38) !important;color:#4a3020 !important;box-shadow:inset 0 1px 1px #fff,0 6px 14px rgba(90,55,25,.07)}
+body .main-content .btn-outline-primary:hover{background:#8a5a3a !important;color:#fff !important}
+
+/* tabel dan kartu */
+.main-content .panel{padding:22px}
+.main-content .table-responsive{border-radius:18px;background:rgba(255,255,255,.9);border:1px solid rgba(160,120,70,.14)}
+.main-content table th,.main-content table td{padding:13px 16px !important;vertical-align:middle}
+.main-content table tbody tr{border-bottom:1px solid rgba(160,120,70,.12)}
+.main-content .dsh-card{border-radius:22px;border-color:#fff;box-shadow:0 14px 32px rgba(90,55,25,.09)}
+.main-content .dsh-board{background:linear-gradient(135deg,#fbeed9,#f4e2d5)}
+.main-content .dsh-group{border-radius:18px;border-color:#fff}
+.main-content .dsh-row:hover{background:#fbf3e6}
+.main-content .dsh-badge.info{background:#f4e6d3;color:#7a5030}
+.ad-new summary{cursor:pointer;list-style:none}.ad-new summary::-webkit-details-marker{display:none}.ad-new[open] summary{margin-bottom:14px}
+.ad-ranks{display:grid;grid-template-columns:repeat(auto-fit,minmax(130px,1fr));gap:12px}
+.ad-ranks div{padding:14px 16px;border-radius:18px;background:linear-gradient(135deg,#fbf0df,#f6e6dc);border:1px solid #fff}
+.ad-ranks b{display:block;font:700 30px/1.1 'Cormorant Garamond',serif;color:#2b1b14}.ad-ranks span{display:block;font-weight:800;font-size:12px;color:#8a5a2e}.ad-ranks small{display:block;font-size:11px;color:#7a6658}
+
+/* sidebar espresso, semua teks putih (mengikuti dasbor di presentasi FAFGEN) */
+body .sidebar,body .sidebar>div,body .sidebar .bg-white{background:linear-gradient(180deg,#3a2317,#24140c) !important}
+body .sidebar .perfect-scrollbar,body .sidebar ul,body .sidebar li.nav-item{background-color:transparent !important}
+body .sidebar a,body .sidebar button,body .sidebar span,body .sidebar h2,body .sidebar h2 *,body .sidebar .nav-link span,body .sidebar .sub-menu a{color:#fff !important;-webkit-text-fill-color:#fff !important}
+body .sidebar svg{color:#f1d9ae !important}
+body .sidebar h2{background:rgba(255,255,255,.07) !important}
+body .sidebar h2,body .sidebar h2 *{color:#f1d9ae !important;-webkit-text-fill-color:#f1d9ae !important}
+body .sidebar .nav-link:hover,body .sidebar .sub-menu a:hover{background:rgba(255,255,255,.1) !important}
+body .sidebar .nav-link.active,body .sidebar li.menu>.nav-link.active,body .sidebar .sub-menu a.text-primary,body .sidebar .sub-menu a.active{background:linear-gradient(135deg,#c9974c,#9a672d) !important;border:0 !important;outline:0 !important;border-radius:12px}
+body .sidebar .sub-menu a{display:block;padding:8px 14px}
+body .sidebar .sub-menu li:before{background:#c9974c !important}
+body .sidebar .main-logo .fg-lg b{color:#f6e2bb !important;-webkit-text-fill-color:#f6e2bb !important}
+body .sidebar .main-logo .fg-lg{font-size:15px !important}
+html body .sidebar ul.sub-menu li a,html body .sidebar ul.sub-menu li a.text-primary,html body .sidebar ul.sub-menu li.active a{color:#fff !important;-webkit-text-fill-color:#fff !important}

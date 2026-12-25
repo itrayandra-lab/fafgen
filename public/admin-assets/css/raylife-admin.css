@@ -1,0 +1,104 @@
+/* RayLife admin: lapisan tampilan di atas template Vristo, menyamakan admin dengan brand toko (navy + kuning, Inter/Space Grotesk). */
+:root {
+    --rl-ink: #1f2937;
+    --rl-navy: #17140f;
+    --rl-navy-2: #243040;
+    --rl-yellow: #cfa95e;
+    --rl-bg: #f5f6f8;
+    --rl-line: #e8eaee;
+    --rl-muted: #6b7280;
+    --rl-radius: 14px;
+}
+
+body.font-nunito, body { font-family: 'Inter', ui-sans-serif, system-ui, sans-serif !important; color: var(--rl-ink); letter-spacing: -0.005em; }
+h1, h2, h3, .text-2xl, .text-xl, .text-lg { font-family: 'Space Grotesk', 'Inter', sans-serif; letter-spacing: -0.02em; }
+
+.screen_loader { display: none !important; }
+.main-container, .main-content { background: var(--rl-bg) !important; }
+
+/* ── Sidebar navy ── */
+.sidebar { box-shadow: none !important; }
+.sidebar > div { background: linear-gradient(180deg, var(--rl-navy) 0%, var(--rl-navy-2) 100%) !important; }
+.sidebar .main-logo span:first-child { color: #fff !important; font-family: 'Space Grotesk', sans-serif; letter-spacing: 0.04em; }
+.sidebar .main-logo span:last-child { color: var(--rl-navy) !important; background: var(--rl-yellow); padding: 1px 7px; border-radius: 6px; font-weight: 700; font-size: 10px; text-transform: uppercase; letter-spacing: 0.06em; }
+.sidebar .collapse-icon { color: rgba(255,255,255,.6); }
+.sidebar ul { font-weight: 500 !important; }
+.sidebar h2 { background: transparent !important; color: rgba(255,255,255,.42) !important; font-size: 10.5px !important; letter-spacing: .12em; font-weight: 700 !important; padding-top: 18px !important; padding-bottom: 6px !important; }
+.sidebar .nav-item > a, .sidebar .nav-item > button { border-radius: 10px !important; padding: 9px 12px !important; color: rgba(255,255,255,.78) !important; background: transparent !important; transition: background .15s, color .15s; }
+.sidebar .nav-item > a span, .sidebar .nav-item > button span, .sidebar .nav-item svg { color: inherit !important; }
+.sidebar .nav-item > a:hover, .sidebar .nav-item > button:hover { background: rgba(255,255,255,.07) !important; color: #fff !important; }
+.sidebar .nav-item > a.active, .sidebar .nav-item > button.active { background: var(--rl-yellow) !important; color: var(--rl-navy) !important; font-weight: 600; }
+.sidebar .sub-menu { border-left: 1px solid rgba(255,255,255,.12); margin-left: 21px !important; padding-left: 4px; }
+.sidebar .sub-menu a { color: rgba(255,255,255,.6) !important; font-size: 13px; padding: 6px 12px !important; }
+.sidebar .sub-menu a::before { display: none !important; }
+.sidebar .sub-menu a:hover, .sidebar .sub-menu a.text-primary { color: var(--rl-yellow) !important; }
+.sidebar .perfect-scrollbar > form button, .sidebar form button { color: rgba(255,255,255,.7) !important; }
+
+/* ── Topbar ── */
+.main-content > .shadow-sm { box-shadow: none !important; border-bottom: 1px solid var(--rl-line); position: sticky; top: 0; z-index: 40; }
+.main-content > .shadow-sm > div { background: rgba(255,255,255,.85) !important; backdrop-filter: blur(12px); }
+.main-content > .shadow-sm .bg-white-light\/40 { background: transparent !important; border: 1px solid var(--rl-line); }
+.main-content > .shadow-sm .rounded-full.bg-primary, .main-content > .shadow-sm [class*="bg-[#4361ee]"] { background: var(--rl-navy) !important; }
+
+/* ── Warna utama: biru Vristo -> navy brand ── */
+.text-primary, .hover\:text-primary:hover, [class*="text-[#4361ee]"] { color: var(--rl-navy) !important; }
+a.text-primary:hover { text-decoration: underline; }
+.bg-primary, [class*="bg-[#4361ee]"] { background-color: var(--rl-navy) !important; }
+.border-primary { border-color: var(--rl-navy) !important; }
+.bg-primary-light, .bg-primary\/10 { background-color: #eef1f5 !important; }
+
+/* ── Kartu / panel ── */
+.panel, .main-content .bg-white.rounded, .main-content .bg-white.rounded-md, .main-content .bg-white.rounded-lg, .main-content .bg-white.rounded-xl {
+    border-radius: var(--rl-radius) !important;
+    border: 1px solid var(--rl-line) !important;
+    box-shadow: 0 1px 2px rgba(16,24,40,.04) !important;
+}
+
+/* ── Tombol ── */
+.btn { border-radius: 10px !important; box-shadow: none !important; font-weight: 600; transition: transform .1s, background .15s; }
+.btn:active { transform: translateY(1px); }
+.btn-primary { background: var(--rl-navy) !important; border-color: var(--rl-navy) !important; color: #fff !important; }
+.btn-primary:hover { background: var(--rl-navy-2) !important; }
+.btn-outline-primary { color: var(--rl-navy) !important; border-color: #cfd5de !important; background: #fff !important; }
+.btn-outline-primary:hover { background: var(--rl-navy) !important; color: #fff !important; border-color: var(--rl-navy) !important; }
+
+/* ── Form ── */
+.form-input, .form-select, .form-textarea, .main-content input[type=text], .main-content input[type=search], .main-content select, .main-content textarea {
+    border-radius: 10px !important; border-color: var(--rl-line) !important; background-color: #fff;
+}
+.form-input:focus, .form-select:focus, .form-textarea:focus, .main-content input:focus, .main-content select:focus, .main-content textarea:focus {
+    border-color: var(--rl-navy) !important; box-shadow: 0 0 0 3px rgba(45,58,75,.12) !important; outline: none;
+}
+
+/* ── Tabel ── */
+.table-responsive table, .main-content table { border-collapse: separate; border-spacing: 0; }
+.main-content table thead th { background: #f8f9fb !important; color: var(--rl-muted) !important; font-size: 11.5px; text-transform: uppercase; letter-spacing: .05em; font-weight: 600 !important; border-bottom: 1px solid var(--rl-line) !important; }
+.main-content table tbody tr { transition: background .12s; }
+.main-content table tbody tr:hover { background: #fafbfc !important; }
+.main-content table td { border-color: var(--rl-line) !important; }
+
+/* ── Badge ── */
+.badge { border-radius: 999px !important; font-weight: 600; padding: 3px 10px; }
+.badge-outline-primary, .badge.bg-primary { border-color: var(--rl-navy) !important; }
+
+/* ── Breadcrumb & footer ── */
+.main-content ul.flex.space-x-2 a { color: var(--rl-muted) !important; }
+.main-content > div > p.text-center, .main-content footer { color: #9ca3af; font-size: 12px; }
+
+/* ── Mode gelap: sidebar tetap navy, permukaan gelap netral ── */
+.dark .main-container, .dark .main-content { background: #0f141b !important; }
+.dark .panel, .dark .main-content .bg-white { background: #161d27 !important; border-color: #222b37 !important; }
+.dark .main-content > .shadow-sm > div { background: rgba(15,20,27,.85) !important; }
+.dark .main-content table thead th { background: #1a222d !important; }
+
+/* ── Kotak "Cara pakai halaman ini" ── */
+.rl-help { background: #fffbe6; border: 1px solid #f5e27a; border-radius: var(--rl-radius); margin-bottom: 20px; color: var(--rl-ink); }
+.rl-help > summary { list-style: none; cursor: pointer; padding: 12px 16px; display: flex; align-items: center; gap: 10px; font-weight: 600; }
+.rl-help > summary::-webkit-details-marker { display: none; }
+.rl-help > summary .rl-help-q { width: 24px; height: 24px; border-radius: 50%; background: var(--rl-yellow); color: var(--rl-navy); display: grid; place-items: center; font-weight: 700; flex: none; }
+.rl-help > summary .rl-help-toggle { margin-left: auto; font-size: 12px; font-weight: 500; color: var(--rl-muted); }
+.rl-help[open] > summary .rl-help-toggle::after { content: 'Sembunyikan'; }
+.rl-help:not([open]) > summary .rl-help-toggle::after { content: 'Tampilkan'; }
+.rl-help ol { margin: 0; padding: 0 16px 14px 50px; list-style: decimal; color: #4b5563; line-height: 1.6; }
+.dark .rl-help { background: #1f1c10; border-color: #4a421a; color: #e5e7eb; }
+.dark .rl-help ol { color: #c7cbd1; }
